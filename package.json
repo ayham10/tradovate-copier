@@ -1,0 +1,15 @@
+{
+  "name": "tradovate-copier",
+  "version": "1.0.0",
+  "description": "Personal Tradovate Trade Copier",
+  "private": true,
+  "scripts": {
+    "install-all": "cd backend && npm install && cd ../frontend && npm install",
+    "dev": "concurrently \"cd backend && npm run dev\" \"cd frontend && npm run dev\"",
+    "build": "cd frontend && npm run build",
+    "start": "cd backend && npm start"
+  },
+  "keywords": ["tradovate", "trading", "copier"],
+  "author": "Personal Use",
+  "license": "MIT"
+}
